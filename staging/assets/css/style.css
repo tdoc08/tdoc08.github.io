@@ -6015,7 +6015,7 @@ p:last-child { margin-bottom: 0; }
 }
 
 /* ============================================================
-   53. Holiday Promo — Black Friday / gift card sale (2026)
+   53. Holiday Promo — gift card sale (2026; Black Friday deals ended 11-30)
    - .promo-bar        slim announcement bar above the header on every page
    - .gift-promo       "15% off" line inside the gift band / gift pages
    - .btn-promo-tag    small tag inside the hero gift button
@@ -6121,6 +6121,8 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-24);
 }
+/* One offer left: center a single card instead of pinning it to column 1 */
+.deal-grid:has(> .deal-card:only-child) { grid-template-columns: minmax(0, 520px); justify-content: center; }
 .deal-card {
   display: flex;
   flex-direction: column;
