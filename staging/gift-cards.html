@@ -50,7 +50,7 @@
   <meta name="theme-color" content="#0D0D0D">
 
 </head>
-<body class="page-dark-hero page-has-sticky-bar">
+<body class="page-dark-hero page-has-sticky-bar page-gift">
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KCBVJLX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- ==================== PROMO BAR — holiday gift card sale, self-expires after 2026-12-31 (style.css §53) ==================== -->
@@ -81,85 +81,127 @@
 
   <main id="main-content">
 
-    <!-- Hero -->
-    <section class="hero hero-inner" aria-label="Evermore Gift Cards">
-      <div class="hero-bg">
-        <img src="../evermore_photos/gulf_shores_storefront/IMG_0757.JPG" alt="Evermore studio, Gulf Shores" loading="eager" fetchpriority="high">
-      </div>
-      <div class="container">
-        <div class="hero-content">
-          <span class="eyebrow">The Perfect Gift</span>
+    <!-- ==================== GIFT HERO — ad landing: offer + one CTA above the fold (style.css §55) ==================== -->
+    <section class="gc-hero" aria-labelledby="gc-hero-heading">
+      <div class="container gc-hero-inner">
+        <div class="gc-hero-text">
+          <span class="eyebrow" data-gift-eyebrow>The Perfect Gift</span>
           <div class="gift-promo" data-promo-end="2026-12-31"><i class="fa-solid fa-tag" aria-hidden="true"></i> <span><strong>15% off</strong> all gift cards through Dec 31</span></div>
-          <h1>Give the Gift<br><em>of Forever.</em></h1>
-          <p>Give someone a piece they'll wear every single day — forever. Evermore gift cards are perfect for any occasion.</p>
-          <div class="hero-btns">
-            <a href="https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order" class="btn btn-primary" target="_blank" rel="noopener" aria-label="Purchase a gift card (opens Square store)">
-              <i class="fa-solid fa-gift" aria-hidden="true"></i> Purchase a Gift Card
+          <h1 id="gc-hero-heading">Give the Gift<br><em>of Forever.</em></h1>
+          <p class="gc-hero-lede">A piece they'll wear every single day — forever. Evermore gift cards are emailed instantly, never expire, and are good at all three studios.</p>
+          <div class="gc-hero-cta">
+            <a href="https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order" class="btn btn-primary gc-buy-btn" target="_blank" rel="noopener" aria-label="Buy a gift card (opens Square checkout in a new tab)">
+              <i class="fa-solid fa-gift" aria-hidden="true"></i> Buy a Gift Card <span class="btn-promo-tag" data-promo-end="2026-12-31">15% Off</span>
             </a>
-            <a href="book.html" class="btn btn-outline">Book an Appointment</a>
+            <a href="#how-it-works" class="gc-hero-link">How it works <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
           </div>
+          <ul class="gc-trust" role="list">
+            <li><i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i> Emailed instantly</li>
+            <li><i class="fa-solid fa-infinity" aria-hidden="true"></i> Never expires</li>
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> All 3 studios</li>
+            <li><i class="fa-solid fa-lock" aria-hidden="true"></i> Secure checkout by Square</li>
+          </ul>
         </div>
-      </div>
-    </section>
-
-    <!-- Gift Card Section -->
-    <section class="section section--noir" aria-labelledby="gift-card-heading">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-img about-img--gift-card reveal">
-            <div class="gift-card-visual" role="img" aria-label="Evermore Permanent Jewelry eGift card">
-              <div class="gift-card-visual-back"></div>
-              <div class="gift-card-visual-front">
-                <img src="../evermore_photos/logos/Logo Files/Primary/Evermore_Logo_Primary_Reverse.png" alt="" loading="lazy" width="280" height="106">
-                <span class="gift-card-visual-label">eGift Card</span>
-              </div>
-            </div>
-          </div>
-          <div class="about-text reveal reveal-delay-2">
-            <span class="eyebrow">Gift Cards</span>
-            <h2 id="gift-card-heading">A Gift They'll Treasure Forever</h2>
-            <div class="divider" style="margin:var(--space-sm) 0;"></div>
-            <p>Permanent jewelry is the gift that never gets lost, never gets taken off, and never gets old. An Evermore gift card lets your recipient choose their perfect piece — the chain style, the fit, the length — all tailored to them on the day of their appointment.</p>
-            <p>Gift cards are valid for all services at all three of our studios — <strong>Gulf Shores, AL</strong>, <strong>West Palm Beach, FL</strong> and <strong>Myrtle Beach, SC</strong> — including permanent jewelry, the oyster shucking experience, and ear piercings.</p>
-            <ul class="feature-list" style="margin:var(--space-sm) 0;">
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Accepted at all 3 studios: Gulf Shores, West Palm Beach &amp; Myrtle Beach</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Valid for all services: jewelry, piercings, oyster shucking</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Digital delivery — arrive instantly via email</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> No expiration date</li>
-            </ul>
-
-            <!-- Gift Card Purchase CTA -->
-            <div class="gift-purchase-card">
-              <div class="gift-promo" data-promo-end="2026-12-31"><i class="fa-solid fa-tag" aria-hidden="true"></i> <span><strong>15% off</strong> through Dec 31</span></div>
-              <h3>Purchase a Gift Card</h3>
-              <p>Choose an amount and it's emailed instantly — straight to them, or to you to print or forward.</p>
-              <a href="https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order" class="btn btn-primary" target="_blank" rel="noopener" aria-label="Purchase a gift card (opens Square store)">
-                <i class="fa-solid fa-gift" aria-hidden="true"></i> Purchase a Gift Card
-              </a>
-              <p class="gift-band-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Secure checkout by Square</p>
+        <div class="gc-hero-media">
+          <img src="../evermore_photos/gallery/matching-gold-bracelets-two-friends.jpg" alt="Two friends showing their matching gold permanent bracelets" class="gc-hero-photo" width="1200" height="1600" fetchpriority="high">
+          <div class="gift-card-visual gc-hero-card" role="img" aria-label="Evermore Permanent Jewelry eGift card">
+            <div class="gift-card-visual-back"></div>
+            <div class="gift-card-visual-front">
+              <img src="../evermore_photos/logos/Logo Files/Primary/Evermore_Logo_Primary_Reverse.png" alt="" width="280" height="106">
+              <span class="gift-card-visual-label">eGift Card</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Occasions -->
-    <section class="section section--dark gift-occasions" aria-labelledby="gift-occasions-heading">
+    <!-- ==================== WHAT THEIR GIFT BECOMES ==================== -->
+    <section class="section section--noir gc-pieces" aria-labelledby="gc-pieces-heading">
       <div class="container">
         <div class="section-header reveal">
-          <span class="eyebrow" data-gift-eyebrow>Who It's For</span>
+          <span class="eyebrow">They Choose, You Give</span>
+          <h2 id="gc-pieces-heading" class="heading-editorial">What Their Gift<br><em>Becomes.</em></h2>
+          <p class="gc-section-lede">Their gift card covers whatever they fall in love with on the day — the chain, the fit, the charms — tailored to them at their appointment.</p>
+        </div>
+        <ul class="gc-pieces-grid" role="list">
+          <li class="gc-piece reveal">
+            <img src="../evermore_photos/gallery/stacked-gold-bracelets-with-charms-800.jpg" alt="Stack of gold permanent bracelets with heart, birthstone and sand dollar charms" loading="lazy" width="800" height="1067">
+            <span class="gc-piece-label">Bracelets</span>
+          </li>
+          <li class="gc-piece reveal reveal-delay-1">
+            <img src="../evermore_photos/gallery/gold-anklet-green-stones-pineapple-800.jpg" alt="Gold permanent anklet with green stones and a pineapple charm" loading="lazy" width="800" height="1067">
+            <span class="gc-piece-label">Anklets</span>
+          </li>
+          <li class="gc-piece reveal reveal-delay-2">
+            <img src="../evermore_photos/gallery/gold-necklace-heart-initial-charm-800.jpg" alt="Gold permanent necklace with a heart and initial charm" loading="lazy" width="800" height="1067">
+            <span class="gc-piece-label">Necklaces</span>
+          </li>
+          <li class="gc-piece reveal">
+            <img src="../evermore_photos/gallery/gold-hand-chain-blue-nails-800.jpg" alt="Dainty gold permanent hand chain linking the wrist to a finger" loading="lazy" width="800" height="1067">
+            <span class="gc-piece-label">Hand Chains</span>
+          </li>
+          <li class="gc-piece reveal reveal-delay-1">
+            <img src="../evermore_photos/gallery/twelve-birthstone-charms-800.jpg" alt="Twelve gold birthstone charm connectors in every birthstone color" loading="lazy" width="800" height="1067">
+            <span class="gc-piece-label">Charms &amp; Birthstones</span>
+          </li>
+          <li class="gc-piece reveal reveal-delay-2">
+            <img src="../evermore_photos/gallery/new-stud-earring-close-up-800.jpg" alt="Close-up of a new sparkling stud earring after an ear piercing" loading="lazy" width="800" height="1067">
+            <span class="gc-piece-label">Ear Piercings</span>
+          </li>
+        </ul>
+        <p class="gc-pieces-note reveal">Also good for the Pearl Reveal oyster shucking experience. Valid for every service at <strong>Gulf Shores, AL</strong>, <strong>West Palm Beach, FL</strong> and <strong>Myrtle Beach, SC</strong>.</p>
+        <div class="cta-row cta-row--center reveal">
+          <a href="https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order" class="btn btn-primary" target="_blank" rel="noopener" aria-label="Buy a gift card (opens Square checkout in a new tab)">
+            <i class="fa-solid fa-gift" aria-hidden="true"></i> Buy a Gift Card
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS ==================== -->
+    <section class="section section--dark gc-how" id="how-it-works" aria-labelledby="how-it-works-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Simple &amp; Easy</span>
+          <h2 id="how-it-works-heading" class="heading-editorial">How It<br><em>Works.</em></h2>
+        </div>
+        <ol class="gc-steps" role="list">
+          <li class="gc-step reveal">
+            <span class="gc-step-num" aria-hidden="true">01</span>
+            <h3>Purchase Online</h3>
+            <p>Choose any amount through our secure Square gift card store. It's emailed instantly — straight to them, or to you to print or forward.</p>
+          </li>
+          <li class="gc-step reveal reveal-delay-1">
+            <span class="gc-step-num" aria-hidden="true">02</span>
+            <h3>They Book a Visit</h3>
+            <p>They book an appointment at any of our three studios — Gulf Shores, West Palm Beach or Myrtle Beach — or catch us at a popup event. Walk-ins welcome.</p>
+          </li>
+          <li class="gc-step reveal reveal-delay-2">
+            <span class="gc-step-num" aria-hidden="true">03</span>
+            <h3>Choose &amp; Redeem</h3>
+            <p>At their appointment they choose their perfect piece and the gift card is applied at checkout. Any remaining balance stays on the card for a future visit.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== OCCASIONS ==================== -->
+    <section class="section section--noir gift-occasions" aria-labelledby="gift-occasions-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Who It's For</span>
           <h2 id="gift-occasions-heading" class="heading-editorial">A Gift for<br><em>Every Occasion.</em></h2>
         </div>
         <div class="gift-occasions-grid">
           <div class="gift-occasion reveal">
-            <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
-            <h3>Birthdays</h3>
-            <p>A birthday gift they'll never take off.</p>
-          </div>
-          <div class="gift-occasion reveal reveal-delay-1">
             <i class="fa-solid fa-snowflake" aria-hidden="true"></i>
             <h3>Holidays</h3>
             <p>The easiest stocking stuffer — delivered by email.</p>
+          </div>
+          <div class="gift-occasion reveal reveal-delay-1">
+            <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
+            <h3>Birthdays</h3>
+            <p>A birthday gift they'll never take off.</p>
           </div>
           <div class="gift-occasion reveal reveal-delay-2">
             <i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i>
@@ -182,86 +224,8 @@
             <p>No occasion needed — just someone you love.</p>
           </div>
         </div>
-        <div class="cta-row cta-row--center gift-occasions-cta reveal">
-          <a href="https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order" class="btn btn-primary" target="_blank" rel="noopener" aria-label="Buy an eGift card (opens Square checkout in a new tab)">
-            <i class="fa-solid fa-gift" aria-hidden="true"></i> Buy an eGift Card
-          </a>
-        </div>
       </div>
     </section>
-
-    <!-- How It Works -->
-    <section class="section section--noir" aria-labelledby="how-it-works-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Simple &amp; Easy</span>
-          <h2 id="how-it-works-heading">How It Works</h2>
-        </div>
-        <div class="gift-steps">
-          <div class="gift-step reveal reveal-delay-1">
-            <h3>Purchase Online</h3>
-            <p>Buy any amount through our secure Square gift card store. A digital gift card is sent instantly to the recipient's email.</p>
-          </div>
-          <div class="gift-step reveal reveal-delay-2">
-            <h3>Book an Appointment</h3>
-            <p>The recipient books their appointment at any of our three studios — Gulf Shores, West Palm Beach or Myrtle Beach — or catches us at a popup event.</p>
-          </div>
-          <div class="gift-step reveal reveal-delay-3">
-            <h3>Choose &amp; Redeem</h3>
-            <p>At their appointment, they choose their perfect piece. The gift card is applied at checkout. Any remaining balance stays on the card for a future visit.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="section section--noir" aria-labelledby="gc-faq-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Questions</span>
-          <h2 id="gc-faq-heading">Gift Card FAQ</h2>
-        </div>
-        <div class="faq-list">
-          <div class="faq-item reveal">
-            <button class="faq-question" aria-expanded="false" aria-controls="gc-faq-1">
-              Can gift cards be used at all three locations?
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" id="gc-faq-1">
-              <p>Yes! Gift cards are valid at all three of our studios — Gulf Shores (Foley), AL, West Palm Beach, FL and Myrtle Beach, SC, all at Tanger Outlets. They can also be used at private events and popups we attend.</p>
-            </div>
-          </div>
-          <div class="faq-item reveal">
-            <button class="faq-question" aria-expanded="false" aria-controls="gc-faq-2">
-              Do gift cards expire?
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" id="gc-faq-2">
-              <p>No expiration dates. The recipient can use their gift card whenever they're ready — whether that's next week or next year.</p>
-            </div>
-          </div>
-          <div class="faq-item reveal">
-            <button class="faq-question" aria-expanded="false" aria-controls="gc-faq-3">
-              What services can the gift card be used for?
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" id="gc-faq-3">
-              <p>Gift cards can be used for any of our services — permanent jewelry, the oyster shucking experience, and ear piercings. They can also be applied to add-on charms and birthstones.</p>
-            </div>
-          </div>
-          <div class="faq-item reveal">
-            <button class="faq-question" aria-expanded="false" aria-controls="gc-faq-4">
-              How will the gift card be delivered?
-              <span class="faq-icon" aria-hidden="true">+</span>
-            </button>
-            <div class="faq-answer" id="gc-faq-4">
-              <p>Gift cards are delivered digitally via email. You can send it directly to the recipient or to yourself to print or forward at a time of your choosing.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
 
     <!-- ==================== CLIENT STORIES ==================== -->
     <section class="section section--noir reviews-section" id="reviews" aria-labelledby="reviews-heading">
@@ -375,27 +339,69 @@
           </button>
         </div>
 
-        <div class="cta-row cta-row--center reveal" style="margin-top:var(--space-48);">
-          <a href="https://www.google.com/search?q=Evermore+Permanent+Jewelry+Foley+AL&action=write-review" class="btn btn-gold-outline" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-google" aria-hidden="true"></i> Leave a Google Review
-          </a>
-        </div>
-
       </div>
     </section>
 
-    <!-- ==================== CTA STRIP ==================== -->
-    <section class="cta-strip" aria-label="Book an appointment">
+    <!-- ==================== FAQ ==================== -->
+    <section class="section section--noir" aria-labelledby="gc-faq-heading">
       <div class="container">
-        <span class="cta-strip-eyebrow reveal">Ready?</span>
+        <div class="section-header reveal">
+          <span class="eyebrow">Questions</span>
+          <h2 id="gc-faq-heading" class="heading-editorial">Gift Card<br><em>FAQ.</em></h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false" aria-controls="gc-faq-1">
+              Can gift cards be used at all three locations?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="gc-faq-1">
+              <p>Yes! Gift cards are valid at all three of our studios — Gulf Shores (Foley), AL, West Palm Beach, FL and Myrtle Beach, SC, all at Tanger Outlets. They can also be used at private events and popups we attend.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false" aria-controls="gc-faq-2">
+              Do gift cards expire?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="gc-faq-2">
+              <p>No expiration dates. The recipient can use their gift card whenever they're ready — whether that's next week or next year.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false" aria-controls="gc-faq-3">
+              What services can the gift card be used for?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="gc-faq-3">
+              <p>Gift cards can be used for any of our services — permanent jewelry, the oyster shucking experience, and ear piercings. They can also be applied to add-on charms and birthstones.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false" aria-controls="gc-faq-4">
+              How will the gift card be delivered?
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" id="gc-faq-4">
+              <p>Gift cards are delivered digitally via email. You can send it directly to the recipient or to yourself to print or forward at a time of your choosing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== CTA STRIP — gift-first ==================== -->
+    <section class="cta-strip" aria-label="Buy a gift card">
+      <div class="container">
+        <span class="cta-strip-eyebrow reveal">The Gift They'll Never Take Off</span>
         <h2 class="cta-strip-heading reveal">
-          <span>Wear it</span> <strong>Forever.</strong>
+          <span>Give</span> <strong>Forever.</strong>
         </h2>
-        <p class="reveal" style="color:rgba(250,247,242,0.6);max-width:48ch;margin:0 auto var(--space-12);">Walk-ins welcome — we fill up fast. No deposit required.</p>
+        <p class="reveal" style="color:rgba(250,247,242,0.6);max-width:48ch;margin:0 auto var(--space-12);">Emailed instantly, never expires, good at all three studios.<span data-promo-end="2026-12-31"> 15% off every gift card through Dec 31.</span></p>
         <div class="cta-row cta-row--center reveal reveal-delay-2">
-          <a href="book.html" class="btn btn-primary">Book Now</a>
-          <a href="#" data-call-cta class="btn btn-gold-outline"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call Now</a>
-          <a href="gift-cards.html" class="btn btn-outline cta-desktop-only"><i class="fa-solid fa-gift" aria-hidden="true"></i> Gift Cards</a>
+          <a href="https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order" class="btn btn-primary" target="_blank" rel="noopener" aria-label="Buy a gift card (opens Square checkout in a new tab)"><i class="fa-solid fa-gift" aria-hidden="true"></i> Buy a Gift Card</a>
+          <a href="book.html" class="btn btn-outline">Book an Appointment</a>
         </div>
       </div>
     </section>
@@ -439,11 +445,10 @@
   <a href="book.html" class="floating-book-btn" aria-label="Book an appointment"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book Now</a>
   <!-- Back to Top -->
   <button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></button>
-  <a href="book.html"
-     class="sticky-book-bar"
-     aria-label="Book your permanent jewelry appointment at Evermore">
-    <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
-    <span class="sticky-book-bar-label">Book Now</span>
+  <!-- Sticky bar on this page sells the gift card instead of booking (Square checkout) -->
+  <a href="https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order" class="sticky-book-bar" target="_blank" rel="noopener" aria-label="Buy a gift card (opens Square checkout in a new tab)">
+    <i class="fa-solid fa-gift" aria-hidden="true"></i>
+    <span class="sticky-book-bar-label">Buy a Gift Card<span data-promo-end="2026-12-31"> · 15% Off</span></span>
   </a>
   <script src="assets/js/main.js"></script>
   <script>document.getElementById('footer-year').textContent = new Date().getFullYear();</script>

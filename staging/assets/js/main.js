@@ -25,6 +25,7 @@ function getCtaLocation(el) {
   if (el.closest('.booking-gift-note')) return 'booking_gift_note';
   if (el.closest('.gift-occasions')) return 'gift_occasions';
   if (el.closest('.gift-purchase-card')) return 'gift_purchase_card';
+  if (el.closest('.gc-pieces')) return 'gift_pieces';
   if (el.closest('.nav-cta-wrap, .nav-cta-dropdown-trigger, .nav-cta-dropdown')) return 'nav_dropdown';
   if (el.closest('.sticky-book-bar')) return 'sticky_bar';
   if (el.closest('.floating-book-btn')) return 'floating_btn';
@@ -440,8 +441,8 @@ function initStickyBookBar() {
     const visible = window.scrollY > SHOW_AFTER;
     bar.classList.toggle('is-visible', visible);
 
-    /* ANALYTICS: one-shot impression for funnel */
-    if (visible && !firedImpression) {
+    /* ANALYTICS: one-shot impression for funnel (skipped where the bar sells gift cards) */
+    if (visible && !firedImpression && !bar.href.includes('squareup.com')) {
       firedImpression = true;
       window.dataLayer.push({
         event: 'book_cta_impression',

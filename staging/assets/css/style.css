@@ -6202,3 +6202,212 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
 @media (max-width: 768px) { .hero--video .hero-also-line { margin-top: var(--space-12); font-size: 0.9rem; } }
 .deal-studios .btn { padding: 0.7rem 1rem; font-size: 0.66rem; }
 .acuity-switch { scroll-margin-top: calc(110px + var(--promo-h)); }
+
+/* ==================================================================
+   55. Gift card landing page (gift-cards.html, body.page-gift)
+   Paid-traffic landing page: offer + one Square CTA above the fold.
+   - .gc-hero          split hero: copy + CTA left, photo + .gift-card-visual right
+   - .gc-trust         icon row of purchase reassurances
+   - .gc-pieces        "What Their Gift Becomes" photo grid
+   - .gc-steps         numbered How It Works steps
+   ================================================================== */
+.gc-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 55% 70% at 78% 45%, rgba(201, 168, 76, 0.14) 0%, transparent 70%),
+    var(--noir);
+  color: var(--cream);
+  padding: calc(var(--nav-height) + 4.5rem) 0 var(--space-96);
+}
+.gc-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: var(--space-64);
+  align-items: center;
+}
+.gc-hero .eyebrow { color: var(--gold-light); display: block; margin-bottom: var(--space-16); }
+.gc-hero .gift-promo { margin-bottom: var(--space-24); }
+.gc-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(3.4rem, 7vw, 6.5rem);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.03em;
+  color: var(--cream);
+  margin: 0 0 var(--space-24);
+}
+.gc-hero h1 em { font-weight: 300; color: var(--gold-light); }
+.gc-hero-lede {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: rgba(250, 247, 242, 0.82);
+  max-width: 46ch;
+  margin: 0 0 var(--space-32);
+}
+.gc-hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-16) var(--space-32);
+}
+.gc-buy-btn { padding: 1.15rem 2.2rem; font-size: 0.85rem; }
+.gc-buy-btn .btn-promo-tag { background: var(--noir); color: var(--gold-light); }
+.gc-hero-link {
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cream);
+  text-decoration: underline;
+  text-decoration-color: rgba(226, 201, 126, 0.6);
+  text-underline-offset: 5px;
+}
+.gc-hero-link i { margin-left: 0.4em; color: var(--gold-light); }
+.gc-hero-link:hover, .gc-hero-link:focus-visible { color: var(--gold-light); }
+.gc-trust {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12) var(--space-24);
+  margin: var(--space-32) 0 0;
+  padding: var(--space-24) 0 0;
+  border-top: 1px solid rgba(201, 168, 76, 0.2);
+}
+.gc-trust li {
+  font-family: var(--font-label);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(250, 247, 242, 0.75);
+}
+.gc-trust i { color: var(--gold-light); margin-right: 0.45em; }
+
+.gc-hero-media { position: relative; padding-bottom: var(--space-48); }
+.gc-hero-photo {
+  display: block;
+  width: 82%;
+  margin-left: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+}
+.gc-hero-card.gift-card-visual {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: min(300px, 62%);
+  margin: 0;
+}
+
+/* What their gift becomes */
+.gc-section-lede {
+  max-width: 52ch;
+  margin: var(--space-24) auto 0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: rgba(250, 247, 242, 0.75);
+}
+.gc-pieces-grid {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-48) 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-16);
+}
+.gc-piece {
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  aspect-ratio: 4 / 5;
+  background: var(--dark);
+}
+.gc-piece img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gc-piece:hover img { transform: scale(1.04); }
+.gc-piece::after {
+  content: '';
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(to top, rgba(13, 13, 13, 0.85), transparent);
+  pointer-events: none;
+}
+.gc-piece-label {
+  position: absolute;
+  left: var(--space-24);
+  bottom: var(--space-24);
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.2vw, 1.9rem);
+  font-weight: 600;
+  color: var(--cream);
+}
+.gc-pieces-note {
+  max-width: 60ch;
+  margin: var(--space-32) auto var(--space-32);
+  text-align: center;
+  font-size: 0.95rem;
+  color: rgba(250, 247, 242, 0.7);
+}
+.gc-pieces-note strong { color: var(--cream); font-weight: 500; }
+
+/* How it works */
+.gc-steps {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-48) 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-48);
+}
+.gc-step { border-top: 1px solid rgba(201, 168, 76, 0.35); padding-top: var(--space-24); }
+.gc-step-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 300;
+  line-height: 1;
+  color: var(--gold-light);
+  margin-bottom: var(--space-16);
+}
+.gc-step h3 {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: var(--cream);
+  margin-bottom: var(--space-8);
+}
+.gc-step p { color: rgba(250, 247, 242, 0.75); font-size: 0.98rem; line-height: 1.7; margin: 0; }
+
+@media (max-width: 900px) {
+  .gc-hero { padding: calc(var(--nav-height) + 2.5rem) 0 var(--space-64); }
+  .gc-hero-inner { grid-template-columns: 1fr; gap: var(--space-48); }
+  .gc-hero-text { text-align: center; }
+  .gc-hero .gift-promo { margin-left: auto; margin-right: auto; }
+  .gc-hero-lede { margin-left: auto; margin-right: auto; }
+  .gc-hero-cta, .gc-trust { justify-content: center; }
+  .gc-hero-media { max-width: 460px; margin: 0 auto; width: 100%; }
+  .gc-pieces-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-12); }
+  .gc-steps { grid-template-columns: 1fr; gap: var(--space-32); }
+}
+@media (max-width: 480px) {
+  .gc-hero h1 { font-size: clamp(2.9rem, 13vw, 3.4rem); }
+  .gc-hero-lede { font-size: 1rem; margin-bottom: var(--space-24); }
+  .gc-hero-cta { flex-direction: column; gap: var(--space-16); }
+  .gc-buy-btn { width: 100%; justify-content: center; }
+  .gc-trust { display: grid; grid-template-columns: 1fr 1fr; text-align: left; gap: var(--space-12); }
+  .gc-trust li { font-size: 0.62rem; }
+  .gc-piece-label { left: var(--space-12); bottom: var(--space-12); font-size: 1.15rem; }
+  .page-gift .gift-occasions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-12); }
+  .page-gift .gift-occasion { padding: var(--space-24) var(--space-12); }
+  .page-gift .gift-occasion h3 { font-size: 1.3rem; }
+  .page-gift .gift-occasion p { font-size: 0.85rem; }
+}
