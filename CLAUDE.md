@@ -246,7 +246,7 @@ Every page must include in `<head>`:
 - Gift cards: Square eGift (`https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order`), redeemable at all three studios.
 - Oyster shucking and ear piercing (Studex) are offered at all three studios (ear piercing added at WPB + MB 2026-11-23). Permanent jewelry stays the primary service; piercing is secondary.
 - Acuity appointment types (on all three calendars): Permanent Jewelry `92570153`, Ear Piercing `92571860`, Pearl Reveal `92571927`, Private Party `92572050`. Booking widgets have a service switcher (`.acuity-switch`); `#book-piercing` deep-links to the piercing calendar.
-- Holiday 2026 sale: 15% off gift cards through 2026-12-31 (promo bar on every page + `holiday-deals.html`, all self-expire via `data-promo-end`). The Black Friday BOGO 50% off permanent jewelry and 25% off ear piercings deals ended 2026-11-30 and were removed from the site — do not mention them.
+- Holiday 2026 sale: 15% off gift cards through 2026-12-31 (promo bar on every page links straight to Square checkout; `holiday-deals.html` stays up, all self-expire via `data-promo-end`). The Black Friday BOGO 50% off permanent jewelry and 25% off ear piercings deals ended 2026-11-30 and were removed from the site — do not mention them.
 
 **Foley, AL (Gulf Shores)**
 - Address: 2601 S McKenzie St Suite 190, Foley, AL 36535 (Tanger Outlets)
