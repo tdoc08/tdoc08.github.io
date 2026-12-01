@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=5fa0e0ff">
+  <link rel="stylesheet" href="assets/css/style.css?v=a498ef1a">
 
   <script type="application/ld+json">
   [
@@ -94,13 +94,44 @@
 
   <main id="main-content">
 
-    <!-- ==================== SERVICES HERO — light, with quick-jump service tiles (style.css §56) ==================== -->
+    <!-- ==================== SERVICES HERO — headline + compact service list, all above the fold (style.css §56) ==================== -->
     <section class="svc-hero" aria-labelledby="svc-hero-heading">
       <div class="container svc-hero-inner">
         <div class="svc-hero-text">
           <span class="eyebrow">Our Services</span>
           <h1 id="svc-hero-heading">Made to Stay.<br><em>Made for You.</em></h1>
-          <p class="svc-hero-lede">Permanent jewelry, birthstones, ear piercing, the Pearl Reveal and private parties. Every service is offered at every Evermore studio. Walk-ins welcome, no deposit required.</p>
+          <nav class="svc-jump" aria-label="Jump to a service">
+            <ul class="svc-jump-list" role="list">
+              <li>
+                <a href="#permanent-jewelry" class="svc-jump-row">
+                  <img src="evermore_photos/gallery/dainty-gold-bracelet-fresh-weld-800.jpg" alt="" width="600" height="800">
+                  <span class="svc-jump-text"><span class="svc-jump-name">Permanent Jewelry</span><span class="svc-jump-sub">Bracelets, anklets, necklaces, birthstones</span></span>
+                  <i class="fa-solid fa-arrow-down svc-jump-arrow" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#ear-piercings" class="svc-jump-row">
+                  <img src="evermore_photos/gallery/new-stud-earring-close-up-800.jpg" alt="" width="600" height="800">
+                  <span class="svc-jump-text"><span class="svc-jump-name">Ear Piercing</span><span class="svc-jump-sub">Lobes, all ages, Studex System 75</span></span>
+                  <i class="fa-solid fa-arrow-down svc-jump-arrow" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#oyster-shucking" class="svc-jump-row">
+                  <img src="evermore_photos/gallery/pearl-reveal-oyster-display-800.jpg" alt="" width="800" height="600">
+                  <span class="svc-jump-text"><span class="svc-jump-name">Pearl Reveal</span><span class="svc-jump-sub">Shuck an oyster, keep the pearl</span></span>
+                  <i class="fa-solid fa-arrow-down svc-jump-arrow" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="#private-events" class="svc-jump-row">
+                  <img src="evermore_photos/gallery/party-fists-bracelet-circle-800.jpg" alt="" width="800" height="778">
+                  <span class="svc-jump-text"><span class="svc-jump-name">Private Parties</span><span class="svc-jump-sub">Bachelorettes, birthdays, popups</span></span>
+                  <i class="fa-solid fa-arrow-down svc-jump-arrow" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </nav>
           <div class="svc-hero-btns">
             <a href="book.html" class="btn btn-primary" data-book-cta><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book Now</a>
             <a href="#" data-call-cta class="btn btn-outline-dark"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call Now</a>
@@ -111,42 +142,6 @@
           <span class="svc-hero-badge"><i class="fa-solid fa-infinity" aria-hidden="true"></i> Clasp-free. Forever.</span>
         </div>
       </div>
-
-      <nav class="container svc-jump" aria-label="Jump to a service">
-        <span class="svc-jump-label">Jump to a service</span>
-        <ul class="svc-jump-list" role="list">
-          <li>
-            <a href="#permanent-jewelry" class="svc-jump-tile">
-              <span class="svc-jump-img"><img src="evermore_photos/gallery/dainty-gold-bracelet-fresh-weld-800.jpg" alt="" width="600" height="800"></span>
-              <span class="svc-jump-text"><span class="svc-jump-num">01</span><span class="svc-jump-name">Permanent Jewelry</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
-            </a>
-          </li>
-          <li>
-            <a href="#birthstones" class="svc-jump-tile">
-              <span class="svc-jump-img"><img src="evermore_photos/gallery/birthstone-charms-assortment-800.jpg" alt="" width="800" height="713"></span>
-              <span class="svc-jump-text"><span class="svc-jump-num">02</span><span class="svc-jump-name">Birthstones &amp; Charms</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
-            </a>
-          </li>
-          <li>
-            <a href="#ear-piercings" class="svc-jump-tile">
-              <span class="svc-jump-img"><img src="evermore_photos/gallery/new-stud-earring-close-up-800.jpg" alt="" width="600" height="800"></span>
-              <span class="svc-jump-text"><span class="svc-jump-num">03</span><span class="svc-jump-name">Ear Piercing</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
-            </a>
-          </li>
-          <li>
-            <a href="#oyster-shucking" class="svc-jump-tile">
-              <span class="svc-jump-img"><img src="evermore_photos/gallery/myrtle-beach-pearl-reveal-station-800.jpg" alt="" width="600" height="800"></span>
-              <span class="svc-jump-text"><span class="svc-jump-num">04</span><span class="svc-jump-name">Pearl Reveal</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
-            </a>
-          </li>
-          <li>
-            <a href="#private-events" class="svc-jump-tile">
-              <span class="svc-jump-img"><img src="evermore_photos/gallery/party-fists-bracelet-circle-800.jpg" alt="" width="800" height="778"></span>
-              <span class="svc-jump-text"><span class="svc-jump-num">05</span><span class="svc-jump-name">Private Parties</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
-            </a>
-          </li>
-        </ul>
-      </nav>
     </section>
 
     <!-- ==================== STICKY SERVICE BAR — active pill follows scroll (initServiceSubnav) ==================== -->
@@ -154,7 +149,6 @@
       <div class="container svc-subnav-inner">
         <ul class="svc-subnav-links" role="list">
           <li><a href="#permanent-jewelry">Permanent Jewelry</a></li>
-          <li><a href="#birthstones">Birthstones</a></li>
           <li><a href="#ear-piercings">Ear Piercing</a></li>
           <li><a href="#oyster-shucking">Pearl Reveal</a></li>
           <li><a href="#private-events">Parties</a></li>
@@ -269,17 +263,10 @@
             <span class="svc-style-name">Hand Chains</span>
           </li>
         </ul>
-      </div>
-    </section>
-
-    <!-- ==================== 02 BIRTHSTONES & CHARMS ==================== -->
-    <section class="svc-section svc-section--gray" id="birthstones" aria-labelledby="bs-heading">
-      <div class="container">
-        <header class="svc-head reveal">
-          <span class="eyebrow">02 &middot; Birthstones &amp; Charms</span>
-          <h2 id="bs-heading" class="svc-title">Wear Everyone<br><em>You Love.</em></h2>
-        </header>
-
+        <div class="svc-subhead svc-anchor reveal" id="birthstones">
+          <h3>Add a <em>Birthstone.</em></h3>
+          <p>Twelve months, twelve stones, plus hearts, moons and stars.</p>
+        </div>
         <div class="svc-split svc-split--reverse">
           <div class="svc-media reveal">
             <img class="svc-media-main" src="evermore_photos/gallery/twelve-birthstone-charms.jpg" srcset="evermore_photos/gallery/twelve-birthstone-charms-800.jpg 800w, evermore_photos/gallery/twelve-birthstone-charms.jpg 1600w" sizes="(max-width: 900px) 85vw, 45vw" alt="Twelve gold birthstone charm connectors, one in every birthstone color" loading="lazy" width="1600" height="1067">
@@ -291,7 +278,7 @@
           </div>
 
           <div class="svc-body reveal reveal-delay-1">
-            <p class="svc-lede">Twelve months, twelve stones. Yours, theirs, the baby's. Pick them at the charm bar and wear everyone you love on one chain.</p>
+            <p class="svc-lede">Yours, theirs, the baby's. Pick them at the charm bar and wear everyone you love on one chain.</p>
             <p>We add each birthstone right onto your chain before we weld it on. Mix months, space them out, or pair a stone with a heart, star or initial.</p>
 
             <h3 class="svc-mini-title">Find Your Month</h3>
@@ -324,11 +311,11 @@
       </div>
     </section>
 
-    <!-- ==================== 03 EAR PIERCING ==================== -->
-    <section class="svc-section" id="ear-piercings" aria-labelledby="ep-heading">
+    <!-- ==================== 02 EAR PIERCING ==================== -->
+    <section class="svc-section svc-section--gray" id="ear-piercings" aria-labelledby="ep-heading">
       <div class="container">
         <header class="svc-head reveal">
-          <span class="eyebrow">03 &middot; Ear Piercing</span>
+          <span class="eyebrow">02 &middot; Ear Piercing</span>
           <h2 id="ep-heading" class="svc-title">Boutique Ear<br><em>Piercing.</em></h2>
         </header>
 
@@ -396,18 +383,17 @@
       </div>
     </section>
 
-    <!-- ==================== 04 PEARL REVEAL (OYSTER SHUCKING) ==================== -->
-    <section class="svc-section svc-section--gray" id="oyster-shucking" aria-labelledby="os-heading">
+    <!-- ==================== 03 PEARL REVEAL (OYSTER SHUCKING) ==================== -->
+    <section class="svc-section" id="oyster-shucking" aria-labelledby="os-heading">
       <div class="container">
         <header class="svc-head reveal">
-          <span class="eyebrow">04 &middot; Oyster Shucking Experience</span>
+          <span class="eyebrow">03 &middot; Oyster Shucking Experience</span>
           <h2 id="os-heading" class="svc-title">The Pearl<br><em>Reveal.</em></h2>
         </header>
 
         <div class="svc-split svc-split--reverse">
-          <div class="svc-media reveal">
-            <img class="svc-media-main" src="evermore_photos/gallery/myrtle-beach-pearl-reveal-station.jpg" srcset="evermore_photos/gallery/myrtle-beach-pearl-reveal-station-800.jpg 600w, evermore_photos/gallery/myrtle-beach-pearl-reveal-station.jpg 1200w" sizes="(max-width: 900px) 85vw, 45vw" alt="The Pearl Reveal station at Evermore with a wooden table under a Pearl Reveal sign" loading="lazy" width="1200" height="1600">
-            <img class="svc-media-inset" src="evermore_photos/gallery/pearl-reveal-oyster-display-800.jpg" alt="Oysters in sealed pouches and pearl jewelry displayed for the Pearl Reveal" loading="lazy" width="800" height="600">
+          <div class="svc-media svc-media--solo reveal">
+            <img class="svc-media-main svc-media-main--wide" src="evermore_photos/gallery/pearl-reveal-oyster-display.jpg" srcset="evermore_photos/gallery/pearl-reveal-oyster-display-800.jpg 800w, evermore_photos/gallery/pearl-reveal-oyster-display.jpg 1200w" sizes="(max-width: 900px) 92vw, 45vw" alt="Pearl Reveal display at Evermore Gulf Shores: oysters in sealed pouches, pearl necklaces and oyster shells" loading="lazy" width="1200" height="900">
           </div>
 
           <div class="svc-body reveal reveal-delay-1">
@@ -450,11 +436,11 @@
       </div>
     </section>
 
-    <!-- ==================== 05 PRIVATE PARTIES ==================== -->
-    <section class="svc-section" id="private-events" aria-labelledby="pe-heading">
+    <!-- ==================== 04 PRIVATE PARTIES ==================== -->
+    <section class="svc-section svc-section--gray" id="private-events" aria-labelledby="pe-heading">
       <div class="container">
         <header class="svc-head reveal">
-          <span class="eyebrow">05 &middot; Private Events &amp; Popups</span>
+          <span class="eyebrow">04 &middot; Private Events &amp; Popups</span>
           <h2 id="pe-heading" class="svc-title">We Bring<br><em>the Party.</em></h2>
         </header>
 
