@@ -6432,7 +6432,6 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
    - .svc-section               numbered service section (white, --gray alternates)
    - .svc-split / .svc-media    photo with overlapping .video-card | copy column
    - .svc-steps / .svc-styles   How It Works photo steps, style tiles
-   - .birthstone-grid           12 CSS-drawn bezel stones (--stone per month)
    - .svc-book                  studio dropdown + Book Now (initServiceBookForms)
    - .video-card / .video-modal tap-to-play vertical videos (initVideoModal)
    ================================================================== */
@@ -6482,7 +6481,7 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
 .svc-hero-media { position: relative; }
 .svc-hero-media img {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1;
   max-height: 520px;
   object-fit: cover;
   border-radius: 4px;
@@ -6490,7 +6489,7 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
 }
 .svc-hero-badge {
   position: absolute;
-  left: -1.5rem;
+  right: -1.5rem;
   bottom: 2rem;
   display: flex;
   align-items: center;
@@ -6856,39 +6855,7 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
   color: var(--white);
 }
 
-/* Birthstones — CSS bezel stones */
-.birthstone-grid {
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 1.2rem 0.5rem;
-  margin: var(--space-16) 0 0;
-}
-.birthstone { text-align: center; }
-.birthstone-gem {
-  display: block;
-  width: 42px;
-  height: 42px;
-  margin: 0 auto 0.5rem;
-  border-radius: 50%;
-  background: var(--stone);
-  background:
-    radial-gradient(circle at 34% 30%, rgba(255, 255, 255, 0.9) 0 7%, transparent 28%),
-    radial-gradient(circle at 50% 55%, var(--stone) 0 50%, color-mix(in srgb, var(--stone) 65%, #000) 100%);
-  box-shadow: 0 0 0 3px #DDBE6C, 0 0 0 4px #A8852F, 0 5px 12px rgba(26, 21, 18, 0.18);
-  transition: transform var(--transition);
-}
-.birthstone:hover .birthstone-gem { transform: translateY(-3px) scale(1.08); }
-.birthstone-month {
-  display: block;
-  font-family: var(--font-label);
-  font-size: 0.64rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--dark);
-}
-.birthstone-name { display: block; font-size: 0.76rem; line-height: 1.3; color: var(--text-light); }
+/* Charm photo row (Add a Birthstone block) */
 .svc-charms {
   list-style: none;
   display: grid;
@@ -7117,7 +7084,6 @@ body.video-modal-open { overflow: hidden; }
   .svc-strip { margin-top: var(--space-32); gap: var(--space-8); }
 }
 @media (max-width: 480px) {
-  .birthstone-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .svc-mini-steps:not(.svc-mini-steps--4) { grid-template-columns: 1fr; }
   .svc-book { padding: var(--space-16); }
   .svc-book-row { flex-direction: column; }
