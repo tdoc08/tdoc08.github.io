@@ -26,6 +26,9 @@ function getCtaLocation(el) {
   if (el.closest('.gift-occasions')) return 'gift_occasions';
   if (el.closest('.gift-purchase-card')) return 'gift_purchase_card';
   if (el.closest('.gc-pieces')) return 'gift_pieces';
+  if (el.closest('.svc-subnav')) return 'services_subnav';
+  const svcSection = el.closest('.svc-section[id]');
+  if (svcSection) return 'services_' + svcSection.id.replace(/-/g, '_');
   if (el.closest('.nav-cta-wrap, .nav-cta-dropdown-trigger, .nav-cta-dropdown')) return 'nav_dropdown';
   if (el.closest('.sticky-book-bar')) return 'sticky_bar';
   if (el.closest('.floating-book-btn')) return 'floating_btn';
@@ -882,9 +885,11 @@ function initAcuityWidget() {
     switchBtns.forEach(b => b.addEventListener('click', () => selectService(b, true)));
     const scrollTarget = qs(".acuity-switch") || wrapper;
     const piercingBtn = switchBtns.find(b => b.dataset.service === 'ear-piercing');
-    const wantsPiercing = window.location.hash === '#book-piercing' ||
-      new URLSearchParams(window.location.search).get('service') === 'ear-piercing';
-    if (piercingBtn && wantsPiercing && !piercingBtn.classList.contains('is-active')) selectService(piercingBtn, false);
+    /* Deep links: #book-piercing, or ?service=<data-service> (services.html studio dropdowns) */
+    const wantedService = window.location.hash === '#book-piercing' ? 'ear-piercing'
+      : new URLSearchParams(window.location.search).get('service');
+    const wantedBtn = wantedService && switchBtns.find(b => b.dataset.service === wantedService);
+    if (wantedBtn && !wantedBtn.classList.contains('is-active')) selectService(wantedBtn, false);
     if (window.location.hash === '#book-piercing') {
       setTimeout(() => scrollTarget.scrollIntoView({ behavior: "smooth", block: "start" }), 300);
     }
@@ -1618,8 +1623,109 @@ function initHeroVideo() {
   }
 }
 
+/* ============================================================
+   Services page (services.html) — tap-to-play videos, studio
+   dropdown booking forms, sticky service bar (style.css §56)
+   ============================================================ */
+function initVideoModal() {
+  const cards = qsa('[data-video-src]');
+  if (!cards.length) return;
+  const modal = qs('#video-modal');
+  const video = modal && qs('video', modal);
+  /* No <dialog> support: open the clip in its own tab instead */
+  if (!video || typeof modal.showModal !== 'function') {
+    cards.forEach(c => c.addEventListener('click', () => window.open(c.dataset.videoSrc, '_blank', 'noopener')));
+    return;
+  }
+  const title = qs('.video-modal-title', modal);
+  let current = '';
+
+  cards.forEach(card => card.addEventListener('click', () => {
+    current = card.dataset.videoTitle || '';
+    title.textContent = current;
+    video.poster = qs('img', card)?.getAttribute('src') || '';
+    video.src = card.dataset.videoSrc;
+    modal.showModal();
+    document.body.classList.add('video-modal-open');
+    video.muted = false;
+    const p = video.play();
+    /* Sound refused (rare after a tap): start muted, the controls can unmute */
+    if (p && p.catch) p.catch(() => { video.muted = true; video.play().catch(() => {}); });
+    window.dataLayer.push({
+      event: 'video_play',
+      video_title: current,
+      cta_location: getCtaLocation(card),
+      page_path: window.location.pathname
+    });
+  }));
+
+  video.addEventListener('ended', () => {
+    window.dataLayer.push({ event: 'video_complete', video_title: current, page_path: window.location.pathname });
+  });
+  modal.addEventListener('close', () => {
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    document.body.classList.remove('video-modal-open');
+  });
+  qs('.video-modal-close', modal).addEventListener('click', () => modal.close());
+  modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });   /* backdrop */
+}
+
+/* <form data-svc-book="<service>"> with a studio <select>: sends the visitor to that
+   studio's booking page with the service preselected. Without JS the form falls back to book.html. */
+function initServiceBookForms() {
+  qsa('form[data-svc-book]').forEach(form => {
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const studio = form.elements.studio.value;
+      if (!studio) return;
+      const service = form.dataset.svcBook;
+      const url = 'book-' + studio + '.html' + (service === 'ear-piercing' ? '#book-piercing'
+        : service === 'permanent-jewelry' ? '#book' : '?service=' + service + '#book');
+      window.dataLayer.push({
+        event: 'book_cta_click',
+        cta_location: getCtaLocation(form),
+        cta_destination: url,
+        location: studio.replace(/-/g, '_'),
+        page_path: window.location.pathname
+      });
+      window.dataLayer.push({
+        event: 'book_location_selected',
+        selected_location: studio.replace(/-/g, '_'),
+        cta_location: getCtaLocation(form),
+        page_path: window.location.pathname
+      });
+      window.location.href = url;
+    });
+  });
+}
+
+function initServiceSubnav() {
+  const nav = qs('.svc-subnav');
+  if (!nav || !('IntersectionObserver' in window)) return;
+  const list = qs('.svc-subnav-links', nav);
+  const links = qsa('a[href^="#"]', nav);
+  const byId = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+
+  const setActive = (a) => {
+    links.forEach(l => {
+      l.classList.toggle('is-active', l === a);
+      if (l === a) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
+    });
+    if (a) list.scrollTo({ left: a.offsetLeft - (list.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+  };
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) setActive(byId.get(en.target.id)); });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  byId.forEach((a, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initAdClickCapture();
+  initVideoModal();
+  initServiceBookForms();
+  initServiceSubnav();
   initHeroVideo();
   initNav();
   initReviews();

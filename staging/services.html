@@ -28,15 +28,15 @@
       "name": "Permanent Jewelry",
       "provider": { "@type": "JewelryStore", "name": "Evermore Permanent Jewelry" },
       "description": "Clasp-free, welded-on bracelets, anklets, necklaces, hand chains, and rings in 14k gold filled, sterling silver, and solid gold.",
-      "areaServed": ["Foley, AL", "West Palm Beach, FL"]
+      "areaServed": ["Gulf Shores, AL", "West Palm Beach, FL", "Myrtle Beach, SC"]
     },
     {
       "@context": "https://schema.org",
       "@type": "Service",
       "name": "Boutique Ear Piercings",
       "provider": { "@type": "JewelryStore", "name": "Evermore Permanent Jewelry" },
-      "description": "Boutique ear piercings with an FDA-registered Studex device and sterile, single-use cartridges. Aftercare included. Available at all three studios — Gulf Shores (Foley), AL, West Palm Beach, FL and Myrtle Beach, SC.",
-      "areaServed": "Foley, AL"
+      "description": "Boutique lobe piercings with the FDA-registered Studex System 75 and sterile, single-use cartridges. Hypoallergenic starter studs and aftercare included.",
+      "areaServed": ["Gulf Shores, AL", "West Palm Beach, FL", "Myrtle Beach, SC"]
     },
     {
       "@context": "https://schema.org",
@@ -56,10 +56,10 @@
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#0D0D0D">
+  <meta name="theme-color" content="#FFFFFF">
 
 </head>
-<body class="page-dark-hero page-has-sticky-bar">
+<body class="page-has-sticky-bar page-services">
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KCBVJLX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- ==================== PROMO BAR — holiday gift card sale, self-expires after 2026-12-31 (style.css §53) ==================== -->
@@ -74,7 +74,7 @@
       <div class="container">
         <div class="nav-inner">
           <a href="index.html" class="nav-logo" aria-label="Evermore Permanent Jewelry — Home">
-            <img src="../evermore_photos/logos/Logo Files/Primary/Evermore_Logo_Primary_Reverse.png" alt="Evermore Permanent Jewelry" loading="eager">
+            <img src="../evermore_photos/logos/Logo Files/Primary/Evermore_Logo_Primary_FullColor.png" alt="Evermore Permanent Jewelry" loading="eager">
           </a>
           <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
             <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
@@ -94,155 +94,393 @@
 
   <main id="main-content">
 
-    <!-- Hero -->
-    <section class="hero hero-inner" aria-label="Evermore Services">
-      <div class="hero-bg">
-        <img src="../evermore_photos/gulf_shores_storefront/IMG_0757.JPG" alt="Evermore studio interior, Gulf Shores" loading="eager">
-      </div>
-      <div class="container">
-        <div class="hero-content">
-          <span class="eyebrow">Everything We Offer</span>
-          <h1>Our<br><em>Services.</em></h1>
-          <p>From welded-on bracelets to boutique ear piercings and the one-of-a-kind oyster shucking experience — we offer something truly special.</p>
-          <div class="hero-btns">
-            <a href="book.html" class="btn btn-primary">Book Now</a>
-            <a href="#" data-call-cta class="btn btn-outline"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call Now</a>
+    <!-- ==================== SERVICES HERO — light, with quick-jump service tiles (style.css §56) ==================== -->
+    <section class="svc-hero" aria-labelledby="svc-hero-heading">
+      <div class="container svc-hero-inner">
+        <div class="svc-hero-text">
+          <span class="eyebrow">Our Services</span>
+          <h1 id="svc-hero-heading">Made to Stay.<br><em>Made for You.</em></h1>
+          <p class="svc-hero-lede">Permanent jewelry, birthstones, ear piercing, the Pearl Reveal and private parties. Every service is offered at every Evermore studio. Walk-ins welcome, no deposit required.</p>
+          <div class="svc-hero-btns">
+            <a href="book.html" class="btn btn-primary" data-book-cta><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book Now</a>
+            <a href="#" data-call-cta class="btn btn-outline-dark"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call Now</a>
           </div>
-          <p class="hero-gift-line"><i class="fa-solid fa-gift" aria-hidden="true"></i><span data-gift-hero>Shopping for someone special?</span> <a href="https://app.squareup.com/gift/MLVGSRNW8ZXRJ/order" target="_blank" rel="noopener" aria-label="Send an eGift card (opens Square checkout in a new tab)">Send an eGift card</a></p>
+        </div>
+        <div class="svc-hero-media">
+          <img src="../evermore_photos/gallery/stacked-bracelets-evermore-neon-sign.jpg" srcset="../evermore_photos/gallery/stacked-bracelets-evermore-neon-sign-800.jpg 600w, ../evermore_photos/gallery/stacked-bracelets-evermore-neon-sign.jpg 1200w" sizes="(max-width: 900px) 1px, 40vw" alt="Wrist wearing a stack of gold permanent bracelets in front of the Evermore neon sign" width="1200" height="1600">
+          <span class="svc-hero-badge"><i class="fa-solid fa-infinity" aria-hidden="true"></i> Clasp-free. Forever.</span>
         </div>
       </div>
+
+      <nav class="container svc-jump" aria-label="Jump to a service">
+        <span class="svc-jump-label">Jump to a service</span>
+        <ul class="svc-jump-list" role="list">
+          <li>
+            <a href="#permanent-jewelry" class="svc-jump-tile">
+              <span class="svc-jump-img"><img src="../evermore_photos/gallery/dainty-gold-bracelet-fresh-weld-800.jpg" alt="" width="600" height="800"></span>
+              <span class="svc-jump-text"><span class="svc-jump-num">01</span><span class="svc-jump-name">Permanent Jewelry</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
+            </a>
+          </li>
+          <li>
+            <a href="#birthstones" class="svc-jump-tile">
+              <span class="svc-jump-img"><img src="../evermore_photos/gallery/birthstone-charms-assortment-800.jpg" alt="" width="800" height="713"></span>
+              <span class="svc-jump-text"><span class="svc-jump-num">02</span><span class="svc-jump-name">Birthstones &amp; Charms</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
+            </a>
+          </li>
+          <li>
+            <a href="#ear-piercings" class="svc-jump-tile">
+              <span class="svc-jump-img"><img src="../evermore_photos/gallery/new-stud-earring-close-up-800.jpg" alt="" width="600" height="800"></span>
+              <span class="svc-jump-text"><span class="svc-jump-num">03</span><span class="svc-jump-name">Ear Piercing</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
+            </a>
+          </li>
+          <li>
+            <a href="#oyster-shucking" class="svc-jump-tile">
+              <span class="svc-jump-img"><img src="../evermore_photos/gallery/myrtle-beach-pearl-reveal-station-800.jpg" alt="" width="600" height="800"></span>
+              <span class="svc-jump-text"><span class="svc-jump-num">04</span><span class="svc-jump-name">Pearl Reveal</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
+            </a>
+          </li>
+          <li>
+            <a href="#private-events" class="svc-jump-tile">
+              <span class="svc-jump-img"><img src="../evermore_photos/gallery/party-fists-bracelet-circle-800.jpg" alt="" width="800" height="778"></span>
+              <span class="svc-jump-text"><span class="svc-jump-num">05</span><span class="svc-jump-name">Private Parties</span><span class="svc-jump-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-down"></i></span></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
     </section>
 
+    <!-- ==================== STICKY SERVICE BAR — active pill follows scroll (initServiceSubnav) ==================== -->
+    <nav class="svc-subnav" aria-label="Services on this page">
+      <div class="container svc-subnav-inner">
+        <ul class="svc-subnav-links" role="list">
+          <li><a href="#permanent-jewelry">Permanent Jewelry</a></li>
+          <li><a href="#birthstones">Birthstones</a></li>
+          <li><a href="#ear-piercings">Ear Piercing</a></li>
+          <li><a href="#oyster-shucking">Pearl Reveal</a></li>
+          <li><a href="#private-events">Parties</a></li>
+        </ul>
+        <a href="book.html" class="btn btn-primary svc-subnav-cta" data-book-cta>Book Now</a>
+      </div>
+    </nav>
 
-    <!-- ==================== PERMANENT JEWELRY ==================== -->
-    <section class="service-detail section--noir" id="permanent-jewelry" aria-labelledby="pj-heading">
+    <!-- ==================== 01 PERMANENT JEWELRY ==================== -->
+    <section class="svc-section" id="permanent-jewelry" aria-labelledby="pj-heading">
       <div class="container">
-        <div class="service-detail-grid">
-          <div class="service-detail-img reveal">
-            <img src="../evermore_photos/gulf_shores_storefront/IMG_5219.JPEG" alt="Permanent gold bracelet welded on wrist" loading="lazy" width="600" height="750">
+        <header class="svc-head reveal">
+          <span class="eyebrow">01 &middot; Our Signature</span>
+          <h2 id="pj-heading" class="svc-title">Permanent<br><em>Jewelry.</em></h2>
+        </header>
+
+        <div class="svc-split">
+          <div class="svc-media reveal">
+            <img class="svc-media-main" src="../evermore_photos/gallery/cross-and-birthstone-bracelet-stack.jpg" srcset="../evermore_photos/gallery/cross-and-birthstone-bracelet-stack-800.jpg 600w, ../evermore_photos/gallery/cross-and-birthstone-bracelet-stack.jpg 1200w" sizes="(max-width: 900px) 85vw, 45vw" alt="Stack of three gold permanent bracelets with a cross, an initial and birthstone charms" loading="lazy" width="1200" height="1600">
+            <button type="button" class="video-card" data-video-src="assets/video/services-how-it-works.mp4" data-video-title="How Permanent Jewelry Works" aria-label="Play video: how permanent jewelry works (22 seconds)">
+              <img src="assets/video/services-how-it-works-poster.jpg" alt="" loading="lazy" width="720" height="1280">
+              <span class="video-card-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <span class="video-card-caption"><span class="video-card-kicker">Watch &middot; 0:22</span><span class="video-card-title">How It Works</span></span>
+            </button>
           </div>
-          <div class="service-detail-text reveal reveal-delay-2">
-            <span class="service-tag">Available at All 3 Studios</span>
-            <h2 id="pj-heading">Permanent Jewelry</h2>
-            <div class="divider" style="margin:var(--space-sm) 0;"></div>
-            <p>Our signature service. Each piece is custom-fitted and welded directly onto your wrist, ankle, neck, or finger using a small, painless spark welder. No clasp. No taking it off. Just beautiful, seamless jewelry that's truly yours forever.</p>
-            <p>We carry chains in 14k gold filled, sterling silver, and solid gold (market price). Charms, birthstones, and custom additions are available.</p>
-            <ul class="feature-list" aria-label="Permanent jewelry features">
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Clasp-free — no latch to fidget with or lose</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Waterproof — safe for showers, pools, ocean</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Airport-friendly — no need to remove at security</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Custom-fitted to your wrist on the spot</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Available in bracelets, anklets, necklaces, hand chains &amp; rings</li>
+
+          <div class="svc-body reveal reveal-delay-1">
+            <p class="svc-lede">Custom-fitted and welded on with a quick, painless spark. No clasp, no taking it off, just a seamless piece that's truly yours.</p>
+            <p>We carry chains in 14k gold filled, sterling silver and solid gold (market price), plus charms, birthstones and custom additions. Choose a bracelet, anklet, necklace, hand chain or ring.</p>
+            <ul class="svc-checks" role="list" aria-label="Permanent jewelry features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Clasp-free, nothing to fidget with or lose</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Waterproof: showers, pools, ocean</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Airport-friendly, no removing at security</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Custom-fitted on the spot</li>
             </ul>
-            <div class="pricing-preview">
-              <h4>Starting Prices</h4>
-              <div class="price-row"><span>14k Gold Filled Bracelet</span><span>$95</span></div>
-              <div class="price-row"><span>Sterling Silver Bracelet</span><span>$85</span></div>
-              <div class="price-row"><span>Solid Gold</span><span>Market Price</span></div>
+            <div class="svc-prices">
+              <h3 class="svc-prices-title">Starting Prices</h3>
+              <div class="svc-price-row"><span>14k Gold Filled Bracelet</span><strong>$95</strong></div>
+              <div class="svc-price-row"><span>Sterling Silver Bracelet</span><strong>$85</strong></div>
+              <div class="svc-price-row"><span>Solid Gold</span><strong>Market Price</strong></div>
             </div>
-            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:var(--space-sm);">
-              <a href="book.html" class="btn btn-primary">Book Now</a>
-            </div>
+            <form class="svc-book" data-svc-book="permanent-jewelry" action="book.html">
+              <h3 class="svc-book-title">Book Permanent Jewelry</h3>
+              <label class="svc-book-label" for="pj-studio">Choose your studio</label>
+              <div class="svc-book-row">
+                <div class="svc-select">
+                  <select id="pj-studio" name="studio" required>
+                    <option value="" selected disabled>Select a studio&hellip;</option>
+                    <option value="gulf-shores">Gulf Shores, AL</option>
+                    <option value="west-palm-beach">West Palm Beach, FL</option>
+                    <option value="myrtle-beach">Myrtle Beach, SC</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </div>
+                <button type="submit" class="btn btn-primary">Book Now</button>
+              </div>
+              <p class="svc-book-note"><i class="fa-solid fa-person-walking" aria-hidden="true"></i> Walk-ins welcome &middot; No deposit required</p>
+            </form>
+          </div>
+        </div>
+
+        <div class="svc-subhead reveal">
+          <h3>How It <em>Works.</em></h3>
+          <p>About 15 minutes from choosing your chain to walking out wearing it.</p>
+        </div>
+        <ol class="svc-steps" role="list">
+          <li class="svc-step reveal">
+            <img src="../evermore_photos/gallery/gulf-shores-pick-your-chain-display-800.jpg" alt="Wall of gold and silver permanent jewelry chains under a Pick Your Chain sign" loading="lazy" width="800" height="600">
+            <span class="svc-step-num">Step 01</span>
+            <h4>Pick Your Chain</h4>
+            <p>Browse our chain wall in 14k gold filled, sterling silver or solid gold.</p>
+          </li>
+          <li class="svc-step reveal reveal-delay-1">
+            <img src="../evermore_photos/gallery/handful-of-birthstone-charms-800.jpg" alt="Palm holding a handful of colorful birthstone charms" loading="lazy" width="800" height="533">
+            <span class="svc-step-num">Step 02</span>
+            <h4>Add a Charm</h4>
+            <p>Make it personal with a birthstone, initial, heart or star.</p>
+          </li>
+          <li class="svc-step reveal reveal-delay-2">
+            <img src="../evermore_photos/gallery/cutting-chain-at-party-800.jpg" alt="Artist cutting a gold chain to size on a client's wrist" loading="lazy" width="600" height="800">
+            <span class="svc-step-num">Step 03</span>
+            <h4>Sized on You</h4>
+            <p>We fit the chain right on your wrist, ankle or neck for the perfect drape.</p>
+          </li>
+          <li class="svc-step reveal reveal-delay-3">
+            <img src="../evermore_photos/gallery/welding-a-bracelet-at-a-party-800.jpg" alt="Artist welding a permanent bracelet closed on a client's wrist" loading="lazy" width="600" height="800">
+            <span class="svc-step-num">Step 04</span>
+            <h4>Welded Forever</h4>
+            <p>A quick, painless spark closes the link. No clasp, nothing to lose.</p>
+          </li>
+        </ol>
+
+        <div class="svc-subhead reveal">
+          <h3>Wear It <em>Anywhere.</em></h3>
+          <p>Bracelets, anklets, necklaces, hand chains and rings.</p>
+        </div>
+        <ul class="svc-styles" role="list">
+          <li class="svc-style reveal">
+            <img src="../evermore_photos/gallery/stacked-gold-bracelets-with-charms-800.jpg" alt="Stack of gold permanent bracelets with heart and birthstone charms" loading="lazy" width="600" height="800">
+            <span class="svc-style-name">Bracelets</span>
+          </li>
+          <li class="svc-style reveal reveal-delay-1">
+            <img src="../evermore_photos/gallery/gold-anklet-green-stones-pineapple-800.jpg" alt="Gold permanent anklet with green stones and a pineapple charm" loading="lazy" width="652" height="800">
+            <span class="svc-style-name">Anklets</span>
+          </li>
+          <li class="svc-style reveal reveal-delay-2">
+            <img src="../evermore_photos/gallery/layered-gold-necklaces-cross-pendant-800.jpg" alt="Layered gold permanent necklaces with a cross pendant" loading="lazy" width="450" height="800">
+            <span class="svc-style-name">Necklaces</span>
+          </li>
+          <li class="svc-style reveal reveal-delay-3">
+            <img src="../evermore_photos/gallery/hand-chain-on-marble-800.jpg" alt="Dainty gold permanent hand chain linking the wrist to a ring" loading="lazy" width="740" height="800">
+            <span class="svc-style-name">Hand Chains</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 02 BIRTHSTONES & CHARMS ==================== -->
+    <section class="svc-section svc-section--gray" id="birthstones" aria-labelledby="bs-heading">
+      <div class="container">
+        <header class="svc-head reveal">
+          <span class="eyebrow">02 &middot; Birthstones &amp; Charms</span>
+          <h2 id="bs-heading" class="svc-title">Wear Everyone<br><em>You Love.</em></h2>
+        </header>
+
+        <div class="svc-split svc-split--reverse">
+          <div class="svc-media reveal">
+            <img class="svc-media-main" src="../evermore_photos/gallery/twelve-birthstone-charms.jpg" srcset="../evermore_photos/gallery/twelve-birthstone-charms-800.jpg 800w, ../evermore_photos/gallery/twelve-birthstone-charms.jpg 1600w" sizes="(max-width: 900px) 85vw, 45vw" alt="Twelve gold birthstone charm connectors, one in every birthstone color" loading="lazy" width="1600" height="1067">
+            <button type="button" class="video-card" data-video-src="assets/video/services-birthstones.mp4" data-video-title="Twelve Months, Twelve Stones" aria-label="Play video: twelve months, twelve birthstones (37 seconds)">
+              <img src="assets/video/services-birthstones-poster.jpg" alt="" loading="lazy" width="720" height="1280">
+              <span class="video-card-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <span class="video-card-caption"><span class="video-card-kicker">Watch &middot; 0:37</span><span class="video-card-title">The Charm Bar</span></span>
+            </button>
+          </div>
+
+          <div class="svc-body reveal reveal-delay-1">
+            <p class="svc-lede">Twelve months, twelve stones. Yours, theirs, the baby's. Pick them at the charm bar and wear everyone you love on one chain.</p>
+            <p>We add each birthstone right onto your chain before we weld it on. Mix months, space them out, or pair a stone with a heart, star or initial.</p>
+
+            <h3 class="svc-mini-title">Find Your Month</h3>
+            <ul class="birthstone-grid" role="list">
+              <li class="birthstone" style="--stone:#9B1B30"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Jan</span><span class="birthstone-name">Garnet</span></li>
+              <li class="birthstone" style="--stone:#9A66CC"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Feb</span><span class="birthstone-name">Amethyst</span></li>
+              <li class="birthstone" style="--stone:#7FD3E6"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Mar</span><span class="birthstone-name">Aquamarine</span></li>
+              <li class="birthstone" style="--stone:#E9EEF2"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Apr</span><span class="birthstone-name">Clear Crystal</span></li>
+              <li class="birthstone" style="--stone:#1FA463"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">May</span><span class="birthstone-name">Emerald</span></li>
+              <li class="birthstone" style="--stone:#C9A0DC"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Jun</span><span class="birthstone-name">Alexandrite</span></li>
+              <li class="birthstone" style="--stone:#D0103A"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Jul</span><span class="birthstone-name">Ruby</span></li>
+              <li class="birthstone" style="--stone:#A6C838"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Aug</span><span class="birthstone-name">Peridot</span></li>
+              <li class="birthstone" style="--stone:#1E4FBF"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Sep</span><span class="birthstone-name">Sapphire</span></li>
+              <li class="birthstone" style="--stone:#F2A6C3"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Oct</span><span class="birthstone-name">Tourmaline</span></li>
+              <li class="birthstone" style="--stone:#E9A23B"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Nov</span><span class="birthstone-name">Topaz</span></li>
+              <li class="birthstone" style="--stone:#4FB3E8"><span class="birthstone-gem" aria-hidden="true"></span><span class="birthstone-month">Dec</span><span class="birthstone-name">Blue Topaz</span></li>
+            </ul>
+            <p class="svc-fine">Birthstone-color charms. Colors shown are approximate; see the full charm bar in studio.</p>
+
+            <h3 class="svc-mini-title">More Charms</h3>
+            <ul class="svc-charms" role="list">
+              <li class="svc-charm"><img src="../evermore_photos/gallery/gold-heart-charms-800.jpg" alt="Gold open heart charms" loading="lazy" width="800" height="533"><span>Hearts</span></li>
+              <li class="svc-charm"><img src="../evermore_photos/gallery/gold-moon-charms-800.jpg" alt="Gold crescent moon charms" loading="lazy" width="800" height="533"><span>Moons</span></li>
+              <li class="svc-charm"><img src="../evermore_photos/gallery/gold-star-charm-800.jpg" alt="Gold open star charm held on a fingertip" loading="lazy" width="800" height="533"><span>Stars</span></li>
+              <li class="svc-charm"><img src="../evermore_photos/gallery/white-stone-charm-connectors-800.jpg" alt="Gold charm connectors with white stones" loading="lazy" width="800" height="533"><span>Pearl White</span></li>
+            </ul>
+            <a href="book.html" class="btn btn-primary" data-book-cta><i class="fa-solid fa-gem" aria-hidden="true"></i> Book Your Birthstone Piece</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== EAR PIERCINGS ==================== -->
-    <section class="service-detail section--noir" id="ear-piercings" aria-labelledby="ep-heading">
+    <!-- ==================== 03 EAR PIERCING ==================== -->
+    <section class="svc-section" id="ear-piercings" aria-labelledby="ep-heading">
       <div class="container">
-        <div class="service-detail-grid reverse">
-          <div class="service-detail-img reveal">
-            <img src="../evermore_photos/gulf_shores_ear_piercings/IMG_8756%20(1).JPEG" alt="Luxury ear piercing studio at Evermore Foley, AL" loading="lazy" width="600" height="750">
+        <header class="svc-head reveal">
+          <span class="eyebrow">03 &middot; Ear Piercing</span>
+          <h2 id="ep-heading" class="svc-title">Boutique Ear<br><em>Piercing.</em></h2>
+        </header>
+
+        <div class="svc-split">
+          <div class="svc-media reveal">
+            <img class="svc-media-main" src="../evermore_photos/gallery/ear-piercing-in-progress.jpg" srcset="../evermore_photos/gallery/ear-piercing-in-progress-800.jpg 534w, ../evermore_photos/gallery/ear-piercing-in-progress.jpg 1066w" sizes="(max-width: 900px) 85vw, 45vw" alt="Evermore piercer in gloves piercing a smiling client's ear lobe in the studio" loading="lazy" width="1066" height="1600">
+            <button type="button" class="video-card" data-video-src="assets/video/services-ear-piercing.mp4" data-video-title="Her First Earrings" aria-label="Play video: her first earrings, an ear piercing at Evermore (17 seconds)">
+              <img src="assets/video/services-ear-piercing-poster.jpg" alt="" loading="lazy" width="720" height="1280">
+              <span class="video-card-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <span class="video-card-caption"><span class="video-card-kicker">Watch &middot; 0:17</span><span class="video-card-title">Her First Earrings</span></span>
+            </button>
           </div>
-          <div class="service-detail-text reveal reveal-delay-2">
-            <span class="service-tag">All 3 Studios</span>
-            <h2 id="ep-heading">Boutique Ear Piercings</h2>
-            <div class="divider" style="margin:var(--space-sm) 0;"></div>
-            <p>Skip the mall kiosks and treat yourself to a truly elevated piercing experience. We pierce with an FDA-registered Studex device and a sterile, single-use cartridge — clean, precise and comfortable.</p>
-            <p>All jewelry is hypoallergenic. Starter jewelry and aftercare solution are included with every piercing. Perfect for lobe piercings on all ages, curated ear stacks, and more.</p>
-            <ul class="feature-list" aria-label="Ear piercing features">
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> FDA-registered Studex piercing device</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Sterile single-use cartridges</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Hypoallergenic starter jewelry included</li>
+
+          <div class="svc-body reveal reveal-delay-1">
+            <p class="svc-lede">Skip the mall kiosk. A calm, boutique piercing experience in a private studio chair.</p>
+            <p>We pierce lobes with the Studex System 75, an FDA-registered device with a sterile, single-use cartridge, so every piercing is clean, precise and comfortable. Great for first earrings, kids and adults alike.</p>
+
+            <ol class="svc-mini-steps" role="list">
+              <li><strong>Pick Your Studs</strong> Choose from our hypoallergenic starter studs.</li>
+              <li><strong>Mark &amp; Approve</strong> We mark each lobe and you approve the spot first.</li>
+              <li><strong>Sparkle</strong> Quick and done, with aftercare to take home.</li>
+            </ol>
+
+            <ul class="svc-checks" role="list" aria-label="Ear piercing features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> FDA-registered Studex System 75</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Sterile, single-use cartridges</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Hypoallergenic starter studs included</li>
               <li><i class="fa-solid fa-check" aria-hidden="true"></i> Aftercare solution included</li>
               <li><i class="fa-solid fa-check" aria-hidden="true"></i> Safe for children and all ages</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Ideal for curated ear stacks</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Ideal for curated lobe stacks</li>
             </ul>
-            <div class="pricing-preview">
-              <h4>Pricing</h4>
-              <div class="price-row"><span>Professional Ear Piercing (both ears)</span><span>$75</span></div>
-              <div class="price-row"><span style="font-size:0.8rem;color:var(--text-light);">Includes starter jewelry + aftercare solution</span><span></span></div>
+
+            <div class="svc-prices">
+              <h3 class="svc-prices-title">Pricing</h3>
+              <div class="svc-price-row"><span>Ear Piercing (both ears)</span><strong>$75</strong></div>
+              <p class="svc-price-note">Includes starter jewelry + aftercare solution</p>
             </div>
-            <span class="eyebrow" style="display:block;margin-top:var(--space-sm);">Book a piercing at</span>
-            <div class="deal-studios" aria-label="Book an ear piercing by studio">
-              <a href="book-gulf-shores.html#book-piercing" class="btn btn-primary"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Gulf Shores, AL</a>
-              <a href="book-west-palm-beach.html#book-piercing" class="btn btn-primary"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> West Palm Beach, FL</a>
-              <a href="book-myrtle-beach.html#book-piercing" class="btn btn-primary"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Myrtle Beach, SC</a>
+
+            <form class="svc-book" data-svc-book="ear-piercing" action="book.html">
+              <h3 class="svc-book-title">Book Your Piercing</h3>
+              <label class="svc-book-label" for="ep-studio">Choose your studio</label>
+              <div class="svc-book-row">
+                <div class="svc-select">
+                  <select id="ep-studio" name="studio" required>
+                    <option value="" selected disabled>Select a studio&hellip;</option>
+                    <option value="gulf-shores">Gulf Shores, AL</option>
+                    <option value="west-palm-beach">West Palm Beach, FL</option>
+                    <option value="myrtle-beach">Myrtle Beach, SC</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </div>
+                <button type="submit" class="btn btn-primary">Book Now</button>
+              </div>
+              <p class="svc-book-note"><i class="fa-solid fa-person-walking" aria-hidden="true"></i> Walk-ins welcome &middot; No deposit required</p>
+            </form>
+            <a href="ear-piercings.html" class="svc-more">Ear piercing details &amp; aftercare <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <ul class="svc-strip" role="list">
+          <li class="reveal"><img src="../evermore_photos/gallery/new-stud-earring-close-up-800.jpg" alt="Close-up of a sparkling new stud earring in a young client's lobe" loading="lazy" width="600" height="800"></li>
+          <li class="reveal reveal-delay-1"><img src="../evermore_photos/gallery/checking-new-piercing-in-mirror-800.jpg" alt="Client checking her new ear piercing in a hand mirror" loading="lazy" width="534" height="800"></li>
+          <li class="reveal reveal-delay-2"><img src="../evermore_photos/gallery/west-palm-beach-ear-piercing-station-1-800.jpg" alt="Bright Evermore ear piercing station with a white studio chair" loading="lazy" width="600" height="800"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 04 PEARL REVEAL (OYSTER SHUCKING) ==================== -->
+    <section class="svc-section svc-section--gray" id="oyster-shucking" aria-labelledby="os-heading">
+      <div class="container">
+        <header class="svc-head reveal">
+          <span class="eyebrow">04 &middot; Oyster Shucking Experience</span>
+          <h2 id="os-heading" class="svc-title">The Pearl<br><em>Reveal.</em></h2>
+        </header>
+
+        <div class="svc-split svc-split--reverse">
+          <div class="svc-media reveal">
+            <img class="svc-media-main" src="../evermore_photos/gallery/myrtle-beach-pearl-reveal-station.jpg" srcset="../evermore_photos/gallery/myrtle-beach-pearl-reveal-station-800.jpg 600w, ../evermore_photos/gallery/myrtle-beach-pearl-reveal-station.jpg 1200w" sizes="(max-width: 900px) 85vw, 45vw" alt="The Pearl Reveal station at Evermore with a wooden table under a Pearl Reveal sign" loading="lazy" width="1200" height="1600">
+            <img class="svc-media-inset" src="../evermore_photos/gallery/pearl-reveal-oyster-display-800.jpg" alt="Oysters in sealed pouches and pearl jewelry displayed for the Pearl Reveal" loading="lazy" width="800" height="600">
+          </div>
+
+          <div class="svc-body reveal reveal-delay-1">
+            <p class="svc-lede">Choose an oyster, shuck it open and discover the real pearl hiding inside. Every one is one of a kind.</p>
+            <p>Then we turn your pearl into a keepsake necklace on the spot. It's a perfect add-on to a permanent jewelry appointment, a fun group activity or a one-of-a-kind gift experience.</p>
+
+            <ol class="svc-mini-steps svc-mini-steps--4" role="list">
+              <li><strong>Choose</strong> Pick your oyster from our selection.</li>
+              <li><strong>Shuck</strong> Open it yourself, with our guidance.</li>
+              <li><strong>Discover</strong> Reveal your natural pearl.</li>
+              <li><strong>Wear It</strong> We set it into a necklace in-store.</li>
+            </ol>
+
+            <div class="svc-prices">
+              <h3 class="svc-prices-title">Pricing</h3>
+              <div class="svc-price-row"><span>Pearl Reveal</span><strong>$30</strong></div>
+              <div class="svc-price-row"><span>Pearl Reveal + Necklace Setting</span><strong>$55</strong></div>
             </div>
-            <a href="ear-piercings.html" class="btn btn-outline-dark" style="margin-top:var(--space-16);">Ear Piercing Details</a>
+
+            <form class="svc-book" data-svc-book="pearl-reveal" action="book.html">
+              <h3 class="svc-book-title">Book a Pearl Reveal</h3>
+              <label class="svc-book-label" for="os-studio">Choose your studio</label>
+              <div class="svc-book-row">
+                <div class="svc-select">
+                  <select id="os-studio" name="studio" required>
+                    <option value="" selected disabled>Select a studio&hellip;</option>
+                    <option value="gulf-shores">Gulf Shores, AL</option>
+                    <option value="west-palm-beach">West Palm Beach, FL</option>
+                    <option value="myrtle-beach">Myrtle Beach, SC</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </div>
+                <button type="submit" class="btn btn-primary">Book Now</button>
+              </div>
+              <p class="svc-book-note"><i class="fa-solid fa-person-walking" aria-hidden="true"></i> Walk-ins welcome &middot; Great for groups</p>
+            </form>
+            <a href="oyster-shucking.html" class="svc-more">More about the Pearl Reveal <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== OYSTER SHUCKING ==================== -->
-    <section class="service-detail section--noir" id="oyster-shucking" aria-labelledby="os-heading">
+    <!-- ==================== 05 PRIVATE PARTIES ==================== -->
+    <section class="svc-section" id="private-events" aria-labelledby="pe-heading">
       <div class="container">
-        <div class="service-detail-grid">
-          <div class="service-detail-img reveal">
-            <img src="../evermore_photos/gulf_shores_storefront/IMG_6147.jpeg" alt="Pearl from oyster shucking experience at Evermore" loading="lazy" width="600" height="750">
-          </div>
-          <div class="service-detail-text reveal reveal-delay-2">
-            <span class="service-tag">All 3 Studios</span>
-            <h2 id="os-heading">Oyster Shucking Experience</h2>
-            <div class="divider" style="margin:var(--space-sm) 0;"></div>
-            <p>One of our most unique and memorable experiences. Choose your oyster, shuck it open, and discover the real pearl hiding inside. Then we'll turn your pearl into a beautiful keepsake necklace on the spot.</p>
-            <p>It's a perfect add-on to a permanent jewelry appointment, a fun group activity, or a one-of-a-kind gift experience. Every pearl is completely unique — just like you.</p>
-            <ul class="feature-list" aria-label="Oyster shucking experience features">
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Choose your oyster from our selection</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Shuck it open yourself (with guidance)</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Discover your one-of-a-kind natural pearl</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Pearl set into a necklace in-store</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Perfect for groups, events &amp; special occasions</li>
-            </ul>
-            <div class="pricing-preview">
-              <h4>Pricing</h4>
-              <div class="price-row"><span>Pearl Reveal</span><span>$30</span></div>
-              <div class="price-row"><span>Pearl Reveal + Necklace Setting</span><span>$55</span></div>
-            </div>
-            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:var(--space-sm);">
-              <a href="locations.html" class="btn btn-outline-dark">Our 3 Locations</a>
-              <a href="book.html" class="btn btn-primary" data-book-cta>Book Now</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+        <header class="svc-head reveal">
+          <span class="eyebrow">05 &middot; Private Events &amp; Popups</span>
+          <h2 id="pe-heading" class="svc-title">We Bring<br><em>the Party.</em></h2>
+        </header>
 
-    <!-- ==================== PRIVATE EVENTS ==================== -->
-    <section class="service-detail section--noir" id="private-events" aria-labelledby="pe-heading">
-      <div class="container">
-        <div class="service-detail-grid reverse">
-          <div class="service-detail-img reveal">
-            <img src="../evermore_photos/party-up_image.jpg" alt="Evermore permanent jewelry private event" loading="lazy" width="600" height="750">
+        <div class="svc-split">
+          <div class="svc-media reveal">
+            <img class="svc-media-main" src="../evermore_photos/gallery/party-welding-station-balloons.jpg" srcset="../evermore_photos/gallery/party-welding-station-balloons-800.jpg 800w, ../evermore_photos/gallery/party-welding-station-balloons.jpg 1600w" sizes="(max-width: 900px) 85vw, 45vw" alt="Evermore permanent jewelry station set up at a private party with balloons" loading="lazy" width="1600" height="1200">
+            <button type="button" class="video-card" data-video-src="assets/video/services-parties.mp4" data-video-title="Bring the Crew" aria-label="Play video: bring the crew, Evermore private parties (22 seconds)">
+              <img src="assets/video/services-parties-poster.jpg" alt="" loading="lazy" width="720" height="1280">
+              <span class="video-card-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              <span class="video-card-caption"><span class="video-card-kicker">Watch &middot; 0:22</span><span class="video-card-title">Bring the Crew</span></span>
+            </button>
           </div>
-          <div class="service-detail-text reveal reveal-delay-2">
-            <span class="service-tag">We Travel to You</span>
-            <h2 id="pe-heading">Private Events &amp; Popups</h2>
-            <div class="divider" style="margin:var(--space-sm) 0;"></div>
-            <p>We bring the Evermore studio experience directly to your event. Whether it's a bachelorette party in a beach house, a birthday dinner, a corporate wellness event, or a market popup — we pack everything up and come to you.</p>
-            <p>We travel within approximately 2 hours of our Gulf Shores (Foley), AL, West Palm Beach, FL and Myrtle Beach, SC studios. Exceptions can be made for special travel requests — just ask.</p>
-            <ul class="feature-list" aria-label="Private events features">
+
+          <div class="svc-body reveal reveal-delay-1">
+            <p class="svc-lede">The full Evermore studio experience, packed up and brought to your event.</p>
+            <p>A bachelorette weekend at the beach house, a birthday dinner, a corporate wellness day or a market popup: we bring everything and come to you. We travel within about 2 hours of our studios, and special travel requests are welcome. Just ask.</p>
+            <ul class="svc-checks" role="list" aria-label="Private events features">
               <li><i class="fa-solid fa-check" aria-hidden="true"></i> Bachelorette &amp; bridal parties</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Birthdays &amp; milestone celebrations</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Birthdays &amp; milestones</li>
               <li><i class="fa-solid fa-check" aria-hidden="true"></i> Corporate events &amp; team activities</li>
               <li><i class="fa-solid fa-check" aria-hidden="true"></i> Market popups &amp; festivals</li>
               <li><i class="fa-solid fa-check" aria-hidden="true"></i> Girls' trips &amp; sorority events</li>
-              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Travel within ~2 hrs of any of our 3 studios</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Or bring the crew to the studio</li>
             </ul>
-            <div style="margin-top:var(--space-sm);display:flex;gap:var(--space-sm);flex-wrap:wrap;">
-              <a href="private-events.html" class="btn btn-primary">Learn More &amp; Inquire</a>
+            <div class="svc-btns">
+              <a href="private-events.html" class="btn btn-primary"><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> Plan a Private Party</a>
               <a href="#" data-call-cta class="btn btn-outline-dark"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call Us</a>
             </div>
           </div>
@@ -250,125 +488,45 @@
       </div>
     </section>
 
-
-    <!-- ==================== CLIENT STORIES ==================== -->
-    <section class="section section--noir reviews-section" id="reviews" aria-labelledby="reviews-heading">
+    <!-- ==================== CLIENT STORIES — light cards ==================== -->
+    <section class="svc-reviews" id="reviews" aria-labelledby="reviews-heading">
       <div class="container">
-        <div class="section-header reveal">
+        <header class="svc-reviews-head reveal">
           <span class="eyebrow">Customer Love</span>
-          <h2 id="reviews-heading" class="heading-editorial">Client<br><em>Stories</em></h2>
-        </div>
-
-        <div class="reviews-stage reveal" id="reviews-stage">
-
-          <div class="review-3d-card pos-center" data-idx="0">
-            <div class="review-3d-stars" aria-label="5 out of 5 stars">
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-            </div>
-            <blockquote class="review-3d-quote">"Absolutely loved my experience at Evermore! The bracelet is stunning and Lauren made the whole process so special. I can't stop staring at my wrist!"</blockquote>
-            <div class="review-3d-meta">
-              <div class="review-3d-avatar" aria-hidden="true">SM</div>
-              <div>
-                <cite class="review-3d-name">Sarah M.</cite>
-                <div class="review-3d-date">December 2024</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="review-3d-card pos-right" data-idx="1">
-            <div class="review-3d-stars" aria-label="5 out of 5 stars">
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-            </div>
-            <blockquote class="review-3d-quote">"We brought our whole group for a bachelorette party — such a unique and memorable experience. Everyone left with beautiful jewelry and huge smiles. Will definitely be back!"</blockquote>
-            <div class="review-3d-meta">
-              <div class="review-3d-avatar" aria-hidden="true">AK</div>
-              <div>
-                <cite class="review-3d-name">Amanda K.</cite>
-                <div class="review-3d-date">November 2024</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="review-3d-card pos-hidden" data-idx="2">
-            <div class="review-3d-stars" aria-label="5 out of 5 stars">
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-            </div>
-            <blockquote class="review-3d-quote">"Lauren is so talented and professional. The studio is gorgeous and the whole process is completely painless. I'll be back for an anklet next!"</blockquote>
-            <div class="review-3d-meta">
-              <div class="review-3d-avatar" aria-hidden="true">RB</div>
-              <div>
-                <cite class="review-3d-name">Rachel B.</cite>
-                <div class="review-3d-date">October 2024</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="review-3d-card pos-hidden" data-idx="3">
-            <div class="review-3d-stars" aria-label="5 out of 5 stars">
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-            </div>
-            <blockquote class="review-3d-quote">"My permanent necklace has been on for 6 months and still looks brand new. People always ask about it — I love telling them it can never come off!"</blockquote>
-            <div class="review-3d-meta">
-              <div class="review-3d-avatar" aria-hidden="true">JT</div>
-              <div>
-                <cite class="review-3d-name">Jessica T.</cite>
-                <div class="review-3d-date">January 2025</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="review-3d-card pos-left" data-idx="4">
-            <div class="review-3d-stars" aria-label="5 out of 5 stars">
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-              <i class="fa-solid fa-star" aria-hidden="true"></i>
-            </div>
-            <blockquote class="review-3d-quote">"The oyster shucking experience is like nothing else! We found two beautiful pearls and had them turned into necklaces on the spot. Best birthday activity ever."</blockquote>
-            <div class="review-3d-meta">
-              <div class="review-3d-avatar" aria-hidden="true">TR</div>
-              <div>
-                <cite class="review-3d-name">Taylor R.</cite>
-                <div class="review-3d-date">February 2025</div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="reviews-carousel-controls">
-          <button class="reviews-carousel-prev" aria-label="Previous review">
-            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-          </button>
-          <div class="reviews-carousel-dots" id="reviews-dots" role="tablist"></div>
-          <button class="reviews-carousel-next" aria-label="Next review">
-            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-          </button>
-        </div>
-
+          <h2 id="reviews-heading" class="svc-title">Client <em>Stories.</em></h2>
+        </header>
+        <ul class="svc-reviews-grid" role="list">
+          <li class="svc-review reveal">
+            <span class="svc-review-stars" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+            <blockquote>"Absolutely loved my experience at Evermore! The bracelet is stunning and Lauren made the whole process so special. I can't stop staring at my wrist!"</blockquote>
+            <div class="svc-review-meta"><span class="svc-review-avatar" aria-hidden="true">SM</span><span><cite>Sarah M.</cite><span class="svc-review-date">December 2024</span></span></div>
+          </li>
+          <li class="svc-review reveal reveal-delay-1">
+            <span class="svc-review-stars" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+            <blockquote>"We brought our whole group for a bachelorette party — such a unique and memorable experience. Everyone left with beautiful jewelry and huge smiles. Will definitely be back!"</blockquote>
+            <div class="svc-review-meta"><span class="svc-review-avatar" aria-hidden="true">AK</span><span><cite>Amanda K.</cite><span class="svc-review-date">November 2024</span></span></div>
+          </li>
+          <li class="svc-review reveal reveal-delay-2">
+            <span class="svc-review-stars" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+            <blockquote>"Lauren is so talented and professional. The studio is gorgeous and the whole process is completely painless. I'll be back for an anklet next!"</blockquote>
+            <div class="svc-review-meta"><span class="svc-review-avatar" aria-hidden="true">RB</span><span><cite>Rachel B.</cite><span class="svc-review-date">October 2024</span></span></div>
+          </li>
+          <li class="svc-review reveal">
+            <span class="svc-review-stars" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+            <blockquote>"My permanent necklace has been on for 6 months and still looks brand new. People always ask about it — I love telling them it can never come off!"</blockquote>
+            <div class="svc-review-meta"><span class="svc-review-avatar" aria-hidden="true">JT</span><span><cite>Jessica T.</cite><span class="svc-review-date">January 2025</span></span></div>
+          </li>
+          <li class="svc-review reveal reveal-delay-1">
+            <span class="svc-review-stars" role="img" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+            <blockquote>"The oyster shucking experience is like nothing else! We found two beautiful pearls and had them turned into necklaces on the spot. Best birthday activity ever."</blockquote>
+            <div class="svc-review-meta"><span class="svc-review-avatar" aria-hidden="true">TR</span><span><cite>Taylor R.</cite><span class="svc-review-date">February 2025</span></span></div>
+          </li>
+        </ul>
         <div class="cta-row cta-row--center reveal" style="margin-top:var(--space-48);">
-          <a href="https://www.google.com/search?q=Evermore+Permanent+Jewelry+Foley+AL&action=write-review" class="btn btn-gold-outline" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.google.com/search?q=Evermore+Permanent+Jewelry+Foley+AL&action=write-review" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-google" aria-hidden="true"></i> Leave a Google Review
           </a>
         </div>
-
       </div>
     </section>
 
@@ -412,6 +570,15 @@
       </div>
     </section>
   </main>
+
+  <!-- Tap-to-play video player (initVideoModal) -->
+  <dialog class="video-modal" id="video-modal" aria-labelledby="video-modal-title">
+    <div class="video-modal-head">
+      <h2 class="video-modal-title" id="video-modal-title">Video</h2>
+      <button type="button" class="video-modal-close" aria-label="Close video"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <video controls playsinline preload="none"></video>
+  </dialog>
 
   <footer class="site-footer" aria-label="Site footer">
     <div class="container">
