@@ -6425,7 +6425,8 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
 }
 
 /* ==================================================================
-   56. Services page — light editorial layout (services.html, body.page-services)
+   56. Services page — light editorial layout (services.html, body.page-light.page-light)
+   .page-light holds the shared light tokens + nav (also used by gift-cards.html, §57)
    White / light-gray page; the gift band goes light, CTA strip + footer stay dark.
    - .svc-hero / .svc-jump      hero headline + compact service list (jump links)
    - .svc-subnav                sticky service pills (active pill: initServiceSubnav)
@@ -6435,17 +6436,17 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
    - .svc-book                  studio dropdown + Book Now (initServiceBookForms)
    - .video-card / .video-modal tap-to-play vertical videos (initVideoModal)
    ================================================================== */
-.page-services {
+.page-light {
   --svc-gray: #F5F4F1;
   --svc-line: #E7E2DA;
   --svc-gold-ink: #8C6C2B;   /* gold dark enough for small text on white (WCAG AA) */
   background: var(--white);
 }
-.page-services .site-nav {
+.page-light .site-nav {
   background: rgba(255, 255, 255, 0.96);
   border-bottom-color: var(--svc-line);
 }
-.page-services .eyebrow { color: var(--svc-gold-ink); }
+.page-light .eyebrow { color: var(--svc-gold-ink); }
 
 /* ── Hero: headline + compact service list (fits above the fold) ── */
 .svc-hero {
@@ -7038,15 +7039,15 @@ body.video-modal-open { overflow: hidden; }
 .svc-review-date { display: block; font-size: 0.78rem; color: var(--text-light); }
 
 /* ── Gift band — light variant on this page ── */
-.page-services .gift-band { background: var(--white); color: var(--text); border-color: var(--svc-line); }
-.page-services .gift-band-heading { color: var(--dark); }
-.page-services .gift-band-heading em { color: var(--svc-gold-ink); }
-.page-services .gift-band-text > p:not(.gift-band-note),
-.page-services .gift-band-note { color: var(--text-light); }
-.page-services .gift-band .gift-promo { color: var(--svc-gold-ink); border-color: var(--gold); }
-.page-services .gift-band .gift-promo strong { color: var(--dark); }
-.page-services .gift-band .btn-outline { color: var(--dark); border-color: var(--dark); background: transparent; }
-.page-services .gift-band .btn-outline:hover { background: var(--dark); color: var(--white); }
+.page-light .gift-band { background: var(--white); color: var(--text); border-color: var(--svc-line); }
+.page-light .gift-band-heading { color: var(--dark); }
+.page-light .gift-band-heading em { color: var(--svc-gold-ink); }
+.page-light .gift-band-text > p:not(.gift-band-note),
+.page-light .gift-band-note { color: var(--text-light); }
+.page-light .gift-promo { color: var(--svc-gold-ink); border-color: var(--gold); }
+.page-light .gift-promo strong { color: var(--dark); }
+.page-light .gift-band .btn-outline { color: var(--dark); border-color: var(--dark); background: transparent; }
+.page-light .gift-band .btn-outline:hover { background: var(--dark); color: var(--white); }
 
 /* ── Responsive ── */
 @media (max-width: 1024px) {
@@ -7105,4 +7106,53 @@ body.video-modal-open { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) {
   .video-card-play::before { animation: none; }
+}
+
+/* ==================================================================
+   57. Gift card page — light theme (gift-cards.html, body.page-light.page-gift)
+   Re-colors the §55 landing page with the §56 light tokens.
+   Section rhythm: hero (white→gray) · pieces (white) · how (gray) ·
+   occasions (white) · reviews (.svc-reviews, gray) · FAQ (white) · CTA strip (dark)
+   ================================================================== */
+.page-light .gc-band { background: var(--white); }
+.page-light .gc-band--gray { background: var(--svc-gray); }
+.page-light .heading-editorial { color: var(--dark); }
+.page-light .heading-editorial em { font-weight: 300; font-style: italic; color: var(--svc-gold-ink); }
+
+.page-light .gc-hero {
+  background:
+    radial-gradient(ellipse 50% 65% at 78% 45%, rgba(201, 168, 76, 0.12) 0%, transparent 70%),
+    linear-gradient(180deg, var(--white) 0%, var(--svc-gray) 100%);
+  color: var(--text);
+  padding: var(--space-64) 0 var(--space-96);
+}
+.page-light .gc-hero h1 { color: var(--dark); font-weight: 600; }
+.page-light .gc-hero h1 em { color: var(--svc-gold-ink); font-style: italic; }
+.page-light .gc-hero-lede { color: var(--text-light); }
+.page-light .gc-hero-link { color: var(--dark); text-decoration-color: var(--gold); }
+.page-light .gc-hero-link i { color: var(--svc-gold-ink); }
+.page-light .gc-hero-link:hover,
+.page-light .gc-hero-link:focus-visible { color: var(--svc-gold-ink); }
+.page-light .gc-trust { border-top-color: var(--svc-line); }
+.page-light .gc-trust li { color: var(--text-light); }
+.page-light .gc-trust i { color: var(--svc-gold-ink); }
+.page-light .gc-hero-photo { box-shadow: var(--shadow-lift); }
+
+.page-light .gc-section-lede,
+.page-light .gc-pieces-note { color: var(--text-light); }
+.page-light .gc-pieces-note strong { color: var(--dark); }
+
+.page-light .gc-step { border-top-color: var(--gold); }
+.page-light .gc-step-num { color: var(--svc-gold-ink); }
+.page-light .gc-step h3 { color: var(--dark); }
+.page-light .gc-step p { color: var(--text-light); }
+
+.page-light .gift-occasion { background: var(--svc-gray); border-color: var(--svc-line); }
+.page-light .gift-occasion:hover { border-color: var(--gold); box-shadow: var(--shadow-card); }
+.page-light .gift-occasion i { color: var(--svc-gold-ink); border-color: var(--gold); background: var(--white); }
+.page-light .gift-occasion h3 { color: var(--dark); }
+.page-light .gift-occasion p { color: var(--text-light); }
+
+@media (max-width: 900px) {
+  .page-light .gc-hero { padding: var(--space-48) 0 var(--space-64); }
 }
