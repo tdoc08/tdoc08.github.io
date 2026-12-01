@@ -6481,7 +6481,7 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
 .svc-hero-media { position: relative; }
 .svc-hero-media img {
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 5;
   max-height: 520px;
   object-fit: cover;
   border-radius: 4px;
@@ -6489,7 +6489,7 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
 }
 .svc-hero-badge {
   position: absolute;
-  right: -1.5rem;
+  left: -1.5rem;
   bottom: 2rem;
   display: flex;
   align-items: center;
@@ -6622,6 +6622,16 @@ html { scroll-padding-top: calc(var(--nav-height) + 50px + var(--promo-h)); }
   .svc-media { position: sticky; top: calc(var(--nav-height) + 90px); }
 }
 .svc-split--reverse .svc-media { padding: 0 0 14% 12%; }
+/* video card tucked further out so it clears the photo subject (Permanent Jewelry stack) */
+.svc-media.svc-media--tuck { padding: 0 18% 22% 0; }
+.svc-media.svc-media--tuck .video-card { width: 30%; }
+@media (max-width: 768px) {
+  .svc-media.svc-media--tuck { padding: 0 28% 22% 0; }
+  .svc-media.svc-media--tuck .video-card { width: 32%; }
+  .svc-media--tuck .video-card-kicker { display: none; }
+  .svc-media--tuck .video-card-title { font-size: 1.05rem; }
+  .svc-media--tuck .video-card-play { width: 46px; height: 46px; }
+}
 /* single photo, no overlapping video card */
 .svc-media.svc-media--solo,
 .svc-split--reverse .svc-media.svc-media--solo { padding: 0; }
